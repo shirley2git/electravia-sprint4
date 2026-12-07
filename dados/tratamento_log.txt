@@ -1,0 +1,13 @@
+Arquivo original: station_data_dataverse.csv | 3395 linhas x 24 colunas
+Valores ausentes por coluna (antes do tratamento): distance=1065
+Linhas totalmente duplicadas removidas: 0
+Sessoes com sessionId repetido removidas: 0
+Datas com ano no formato errado (00AA -> 20AA) corrigidas: 3395 sessoes
+Linhas sem campo obrigatorio (id, datas, energia ou valor) removidas: 0
+Distancia ausente mantida como vazio (campo opcional): 1065 sessoes
+Removidas por termino antes ou igual ao inicio: 0
+Removidas por duracao maior que 24 h: 1
+Removidas por energia zero ou negativa: 55
+Removidas por valor negativo: 0
+Sessoes em que chargeTimeHrs difere das datas em mais de 6 min: 0 (usamos a duracao calculada pelas datas)
+Arquivo tratado: recargas_tratado.csv | 3339 linhas x 15 colunas (56 linhas removidas no total)
